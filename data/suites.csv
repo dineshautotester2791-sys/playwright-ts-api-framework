@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","106","GET - Verify 404 for non-existent user","","Thu Dec 10 10:27:53 UTC 2026","passed","Thu Dec 10 10:27:53 UTC 2026","User Management API","user.api.spec.ts","",""
+"","196","POST - Create a new user and verify response payload","","Thu Dec 10 10:27:52 UTC 2026","passed","Thu Dec 10 10:27:53 UTC 2026","User Management API","user.api.spec.ts","",""
+"","169","PUT - Update an existing user","","Thu Dec 10 10:27:53 UTC 2026","passed","Thu Dec 10 10:27:53 UTC 2026","User Management API","user.api.spec.ts","",""
+"","179","GET - Fetch user by ID and validate JSON schema","","Thu Dec 10 10:27:52 UTC 2026","passed","Thu Dec 10 10:27:52 UTC 2026","User Management API","user.api.spec.ts","",""
