@@ -1,0 +1,19 @@
+{
+  "name": "playwright-ts-api-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:qa": "TEST_ENV=qa playwright test",
+    "test:dev": "TEST_ENV=dev playwright test",
+    "report:generate": "allure generate allure-results --clean -o allure-report",
+    "report:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.20.7",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "allure-playwright": "^3.0.6",
+    "typescript": "^5.7.2"
+  }
+}
